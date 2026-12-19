@@ -29,7 +29,8 @@ Every module has:
 - 🧩 real-life "think it through" challenges that turn exam-style ideas into authentic problems
 - 🌏 real-world and industry links, plus careers
 - 💗 a "Do good, stay safe" card: benefit, risk, safeguard (learning with **HEART**: Honesty, Empathy, Accountability, Respect, Thoughtful stewardship)
-- 💡 random **"Do you know?"** facts that marry chemistry and computing, with "Tell me another!"
+- 💡 random **"Do you know?"** facts that marry chemistry and computing, each with its own illustration, plus "Tell me another!"
+- 🌗 a living sky: the page light shifts gradually from dawn to noon to dusk to night with the visitor's device clock, with a sun/moon dial to preview any hour
 
 Learners track their own progress, badges and reflections on the **My Journey** page. Everything is stored only in their browser, with backup/restore and a printable portfolio.
 

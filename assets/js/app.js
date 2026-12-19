@@ -23,17 +23,20 @@ document.body.append(h('footer',{},h('div',{class:'wrap'},
   h('p',{},h('b',{},'Chemputing'),' · a K-12 Chemistry × Computing learning ladder. Learn by doing, explore with wonder, and use science and technology to do good.'),
   h('p',{class:'note'},'Your progress and reflections are saved only in this browser (no account, nothing sent to a server). Anonymous page-view counts are collected with GoatCounter, which uses no cookies. Illustrations made with Canva.'))));
 
-/* Do you know? */
+/* Do you know? (each fact has its own illustration: assets/img/facts/fNN.webp) */
 const FACTS=window.FACTS;let lastFact=-1;
-const pickFact=()=>{const lvl=page==='stage'?cur:5;const pool=FACTS.map((f,i)=>[f,i]).filter(([f])=>f.s<=Math.max(lvl,1)+1);let k;do{k=pool[Math.random()*pool.length|0];}while(pool.length>1&&k[1]===lastFact);lastFact=k[1];return k[0];};
+const factImg=i=>`assets/img/facts/f${String(i).padStart(2,'0')}.webp`;
+const pickFact=()=>{const lvl=page==='stage'?cur:5;const pool=FACTS.map((f,i)=>[f,i]).filter(([f])=>f.s<=Math.max(lvl,1)+1);let k;do{k=pool[Math.random()*pool.length|0];}while(pool.length>1&&k[1]===lastFact);lastFact=k[1];return k;};
 const panel=h('div',{class:'dyk',role:'dialog','aria-label':'Do you know?'});
-const fillPanel=()=>{const f=pickFact();panel.innerHTML='';panel.append(h('button',{class:'x','aria-label':'Close',onclick:()=>panel.classList.remove('show')},'×'),
-  h('h4',{},'💡 Do you know?'),h('div',{class:'fact fade-in'},f.t),h('div',{class:'src'},'Source/topic: '+f.src),
-  h('div',{class:'row',style:'margin-top:12px'},h('button',{class:'btn sm green',type:'button',onclick:fillPanel},'Tell me another! ✨'),h('button',{class:'btn sm white',type:'button',onclick:()=>panel.classList.remove('show')},'Maybe later')));};
+const fillPanel=()=>{const [f,i]=pickFact();panel.innerHTML='';panel.append(h('button',{class:'x','aria-label':'Close',onclick:()=>panel.classList.remove('show')},'×'),
+  h('img',{class:'pic fade-in',src:factImg(i),alt:'Illustration for this fact'}),
+  h('div',{class:'body'},h('h4',{},'💡 Do you know?'),h('div',{class:'fact fade-in'},f.t),h('div',{class:'src'},'Source/topic: '+f.src),
+  h('div',{class:'row',style:'margin-top:12px'},h('button',{class:'btn sm primary',type:'button',onclick:fillPanel},'Tell me another! ✨'),h('button',{class:'btn sm white',type:'button',onclick:()=>panel.classList.remove('show')},'Maybe later'))));};
 const fab=h('button',{class:'dyk-fab',type:'button','aria-label':'Do you know? Show a fun fact',onclick:()=>{if(panel.classList.toggle('show'))fillPanel();}},h('img',{src:'assets/img/mascot-sm.webp',alt:''}));
 document.body.append(fab,panel);
-window.inlineFact=(el)=>{const box=h('div',{});const draw=()=>{const f=pickFact();box.innerHTML='';box.append(h('div',{class:'fact fade-in',style:'font-size:1.15rem'},f.t),h('div',{class:'note'},'Source/topic: '+f.src),
-  h('div',{class:'row',style:'margin-top:10px'},h('button',{class:'btn sm green',type:'button',onclick:draw},'Tell me another! ✨')));};draw();el.append(box);};
+window.inlineFact=(el,small)=>{const box=h('div',{});const draw=()=>{const [f,i]=pickFact();box.innerHTML='';box.append(h('div',{class:'factcard'+(small?' sm':'')},h('img',{class:'fade-in',src:factImg(i),alt:'Illustration for this fact',loading:'lazy'}),
+  h('div',{},h('div',{class:'fact fade-in',style:'font-size:'+(small?'1rem':'1.15rem')},f.t),h('div',{class:'note'},'Source/topic: '+f.src),
+  h('div',{class:'row',style:'margin-top:10px'},h('button',{class:'btn sm primary',type:'button',onclick:draw},'Tell me another! ✨')))));};draw();el.append(box);};
 
 /* ---------- HOME ---------- */
 if(page==='home'){
@@ -93,7 +96,7 @@ if(page==='stage'){
         h('aside',{},h('div',{class:'valuecard'},h('div',{class:'bg2'},h('b',{},'💗 Do good, stay safe')),h('div',{},'🌟 ',h('b',{},'Good: '),m.values.good),h('div',{},'⚠️ ',h('b',{},'Watch out: '),m.values.risk),h('div',{},'🛡️ ',h('b',{},'Safeguard: '),m.values.safe)),
           h('div',{class:'box world'},h('h4',{},'🌏 Real world & industry'),h('ul',{},...m.world.map(x=>h('li',{},x)))),
           h('div',{class:'box'},h('h4',{},'🚀 Careers to explore'),h('div',{},m.careers)),
-          h('div',{class:'box',style:'background:#fffdf0'},h('h4',{},'💡 Do you know?'),(()=>{const b=h('div',{});inlineFact(b);return b;})())))));});
+          h('div',{class:'box',style:'background:#fffdf0'},h('h4',{},'💡 Do you know?'),(()=>{const b=h('div',{});inlineFact(b,true);return b;})())))));});
   const nx=S.find(x=>x.id===s.id+1),pv=S.find(x=>x.id===s.id-1);
   wrap.append(h('div',{class:'row',style:'justify-content:space-between;margin:20px 0'},pv?h('a',{class:'btn white',href:`stage.html?s=${pv.id}`},'⬅ Stage '+pv.id+': '+pv.name):h('span'),nx?h('a',{class:'btn',href:`stage.html?s=${nx.id}`},'Climb to Stage '+nx.id+': '+nx.name+' ➜'):h('a',{class:'btn green',href:'journey.html'},'🎒 See my journey')));
   if(location.hash)setTimeout(()=>document.querySelector(location.hash)?.scrollIntoView(),300);
