@@ -10,7 +10,7 @@ Too often, students are asked to pick a side: the lab coat or the laptop, test t
 
 ## What is it?
 
-A free, playful K-12 learning ladder that blends **chemistry** with **computational thinking, coding and emerging technologies** (AI, blockchain and quantum). It's built for appreciation, curiosity and lifelong learning, not for high-stakes exams.
+A free, playful K-12 learning ladder that stands on two big pillars, **Chemistry** and **Computing**. Computing covers computational thinking, coding and data, plus emerging technologies such as AI, robotics and physical intelligence, blockchain and quantum computing (a growing, non-exhaustive list). It's built for appreciation, curiosity and lifelong learning, not for high-stakes exams.
 
 | Stage | Who | Theme |
 |---|---|---|
@@ -18,7 +18,7 @@ A free, playful K-12 learning ladder that blends **chemistry** with **computatio
 | 2 · Young Investigators | Grades 4–6 · Primary 4–6 | Test, measure, code with conditions, ask "what if?" |
 | 3 · Makers & Modellers | Grades 7–8 · Secondary 1–2 | Build models of atoms and code, find patterns in data |
 | 4 · Analysts & Problem Solvers | Grades 9–10 · Secondary 3–4/5 | Simulate, analyse and train models for real problems |
-| 5 · Innovators & Changemakers | Grades 11–12 · JC · Polytechnic · ITE | Design solutions with AI, blockchain and quantum, responsibly |
+| 5 · Innovators & Changemakers | Grades 11–12 · JC · Polytechnic · ITE | Design responsible solutions with chemistry and emerging computing technologies |
 
 Four **spiral strands** return at every stage, deeper each time: *Matter & Data*, *Change & Code*, *Patterns & AI*, and *Trust & Tomorrow*.
 
