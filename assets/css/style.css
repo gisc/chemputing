@@ -301,3 +301,24 @@ main,footer{position:relative;z-index:1}
 /* Cheo stands freely in the greeting card: no frame */
 .human>img{border:0;box-shadow:none;transform:none;border-radius:50%;background:transparent;mix-blend-mode:multiply}
 .human>img{border-radius:0;mix-blend-mode:normal;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(36,34,63,.18))}
+
+/* ---------- Phones: everything in one glance, nothing scrolls sideways ---------- */
+@media(max-width:700px){
+  .nav .wrap{flex-wrap:wrap;gap:6px 8px}
+  .nav ul{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;width:100%;margin:0;padding:0 0 6px;overflow:visible}
+  .nav ul li{grid-column:span 2}
+  .nav ul li:nth-last-child(-n+2){grid-column:span 5}
+  .nav a.pill{display:block;text-align:center;padding:5px 2px;font-size:.8rem;white-space:nowrap}
+  .tablewrap{overflow-x:visible}
+  table.stack,table.stack tbody,table.stack tr,table.stack td,table.stack th{display:block;width:auto}
+  table.stack tr.headrow{display:none}
+  table.stack{border-spacing:0}
+  table.stack tr{margin:0 0 12px;border:2px solid var(--ink);border-radius:16px;padding:8px 10px;background:#fff}
+  table.stack td,table.stack th{border:0;border-radius:0;padding:6px 2px;background:none}
+  table.stack td+td,table.stack th+td{border-top:1.5px dashed rgba(36,34,63,.18)}
+  table.stack td[data-label]::before{content:attr(data-label);display:block;font-family:var(--fh);font-weight:700;font-size:.78rem;letter-spacing:.02em;color:var(--violet);text-transform:uppercase}
+  table.matrix tr{background:rgba(255,255,255,.75)}
+  table.matrix tr>th{font-size:1.05rem}
+  table.matrix td:hover{transform:none;box-shadow:none}
+}
+@media(max-width:700px){.nav ul li:nth-last-child(-n+2) a.pill{background:#fff;border-color:rgba(36,34,63,.25)}}

@@ -125,3 +125,11 @@ if(page==='journey'){
   draw();
 }
 })();
+
+/* Tables become stacked cards on narrow screens: each cell is labelled with its column heading. */
+(function(){
+  const label=t=>{const head=t.querySelector('tr');if(!head||!head.querySelector('th'))return;const names=[...head.children].map(c=>c.textContent.trim());
+    t.classList.add('stack');t.querySelectorAll('tr').forEach((tr,i)=>{if(i===0){tr.classList.add('headrow');return;}[...tr.children].forEach((c,j)=>{if(!c.dataset.label&&names[j])c.dataset.label=names[j];});});};
+  const all=()=>document.querySelectorAll('table').forEach(label);
+  all();new MutationObserver(all).observe(document.body,{childList:true,subtree:true});
+})();
