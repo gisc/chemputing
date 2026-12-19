@@ -298,3 +298,5 @@ main,footer{position:relative;z-index:1}
 .hero .orb,.hero .bits{z-index:-1}
 .hero .orb{opacity:.3;filter:blur(18px)}
 @media(max-width:760px){.hero .orb,.hero .bits{display:none}}
+/* Cheo stands freely in the greeting card: no frame */
+.human>img{border:0;box-shadow:none;transform:none;border-radius:50%;background:transparent;mix-blend-mode:multiply}
