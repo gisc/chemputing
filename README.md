@@ -40,7 +40,7 @@ See the [research & design page](https://gisc.github.io/chemputing/educators.htm
 
 ## Tech
 
-Plain HTML, CSS and JavaScript, no build step. Hosted on GitHub Pages. Responsive for laptops, tablets and phones. Anonymous page-view analytics with [GoatCounter](https://chemputing.goatcounter.com) (no cookies). Illustrations made with Canva.
+Plain HTML, CSS and JavaScript, no build step. Hosted on GitHub Pages. Responsive for laptops, tablets and phones. Anonymous page-view analytics with [GoatCounter](https://chemputing.goatcounter.com) (no cookies). Illustrations made with Canva, starring Cheo, our curious lion-cub mascot who loves chemistry and computing equally.
 
 Run locally: `python3 -m http.server` in this folder, then open http://localhost:8000.
 

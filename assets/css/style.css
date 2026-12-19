@@ -289,8 +289,8 @@ main,footer{position:relative;z-index:1}
 .nav .wrap{position:relative}
 @media(max-width:700px){.skydial{margin-left:auto;padding:1px 8px 1px 4px;font-size:.75rem}.skydial svg{width:54px;height:28px}.skypop{top:52px;right:12px}}
 .stagehead h1{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
-.human.duo{display:grid;grid-template-columns:170px 1fr 170px;gap:20px;padding:18px;background:linear-gradient(135deg,rgba(255,111,97,.22),rgba(255,217,94,.35) 50%,rgba(18,181,160,.22))}
-.human.duo img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:22px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
-.human.duo img:first-child{transform:rotate(-3deg)}.human.duo img:last-child{transform:rotate(3deg)}
-@media(max-width:760px){.human.duo{grid-template-columns:1fr 1fr}.human.duo>div{grid-column:1/-1;grid-row:2}}
 .dyk-fab{border-color:var(--coral)}
+
+.human>img{width:190px;flex:0 0 190px;aspect-ratio:1;object-fit:cover;border-radius:24px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transform:rotate(-3deg);background:#fff8ea}
+.human{padding:18px 22px;background:linear-gradient(135deg,rgba(255,111,97,.18),rgba(255,217,94,.32) 50%,rgba(18,181,160,.18))}
+@media(max-width:640px){.human{flex-direction:column;text-align:center}.human>img{width:170px;flex-basis:auto}}
