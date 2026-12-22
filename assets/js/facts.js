@@ -31,10 +31,10 @@ window.FACTS = [
  {s:4,t:"In 2024, the US standards agency NIST published its first post-quantum encryption standards, designed to resist future quantum computers.",src:"NIST FIPS 203–205"},
  {s:4,t:"Richard Feynman suggested in 1981 that to simulate nature properly, you'd need a computer that works by quantum rules.",src:"Feynman, 1981"},
  {s:4,t:"Training and running big AI models uses lots of electricity and water for cooling, so chemists are designing better coolants and chip materials.",src:"Data centre sustainability"},
- {s:5,t:"Making ammonia for fertiliser (the Haber–Bosch process) uses around 1–2% of the world's energy. Quantum computers may one day help find a better catalyst, inspired by the FeMoco enzyme.",src:"Reiher et al., PNAS 2017"},
+ {s:5,t:"Making ammonia for fertiliser (the Haber–Bosch process) uses around 1–2% of the world's energy. Quantum computers may one day help find a better catalyst, inspired by FeMoco, the active part of an enzyme that bacteria use.",src:"Reiher et al., PNAS 2017"},
  {s:5,t:"Microsoft and a US national lab used AI and cloud computing to screen about 32 million candidates and found a battery electrolyte that could use up to 70% less lithium.",src:"Microsoft & PNNL, 2024"},
- {s:5,t:"Simulating caffeine exactly on a classical computer has been estimated to need about 10^48 bits, close to the number of atoms in the Earth.",src:"Quantum chemistry estimates"},
+ {s:5,t:"Simulating caffeine exactly on a classical computer has been estimated to need about 10^48 bits, about 1% of the number of atoms in the whole Earth.",src:"Quantum chemistry estimates"},
  {s:5,t:"In 2022, researchers showed a drug-discovery AI could be reversed to propose thousands of toxic molecules in hours, a wake-up call about dual-use AI.",src:"Urbina et al., Nature Machine Intelligence 2022"},
- {s:5,t:"The EU will require a digital 'battery passport' for EV and large industrial batteries from 2027, tracing materials, carbon footprint and recycled content.",src:"EU Battery Regulation"},
+ {s:5,t:"The EU will require a digital 'battery passport' for electric vehicle, e-bike, e-scooter and large industrial batteries from February 2027, tracing materials, carbon footprint and recycled content.",src:"EU Battery Regulation"},
  {s:5,t:"Paper chromatography separates inks because different molecules travel at different speeds, a bit like a sorting algorithm racing items to their places.",src:"Chromatography"}
 ];
