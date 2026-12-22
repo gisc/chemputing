@@ -286,8 +286,8 @@ E.particles=(el,c,done)=>{
   // Chance that a collision reacts = exp(-activation energy / temperature), the idea behind the Arrhenius equation.
   const step=()=>{time+=DT;const v=1.3*Math.sqrt(+T.value),chance=Math.exp(-(cat.checked?5:9)/+T.value);
     for(const p of P){p.x+=Math.cos(p.a)*v;p.y+=Math.sin(p.a)*v;if(p.x<6||p.x>W-6)p.a=Math.PI-p.a;if(p.y<6||p.y>H-6)p.a=-p.a;p.x=Math.max(6,Math.min(W-6,p.x));p.y=Math.max(6,Math.min(H-6,p.y));if(p.cd)p.cd--;}
-    const add=[];for(let i=0;i<P.length;i++){const a=P[i];if(a.k===2||a.gone||a.cd)continue;for(let j=i+1;j<P.length;j++){const b=P[j];if(b.gone||b.cd||a.k+b.k!==1)continue;const dx=a.x-b.x,dy=a.y-b.y;if(dx*dx+dy*dy<144){hits++;
-        if(Math.random()<chance){a.gone=b.gone=true;made++;add.push({x:(a.x+b.x)/2,y:(a.y+b.y)/2,a:Math.random()*7,k:2,cd:0});}else{const t=Math.atan2(dy,dx);a.a=t;b.a=t+Math.PI;a.cd=b.cd=12;}break;}}}
+    const add=[];for(let i=0;i<P.length;i++){const a=P[i];if(a.k===2||a.gone||a.cd)continue;for(let j=i+1;j<P.length;j++){const b=P[j];if(b.gone||b.cd||a.k+b.k!==1)continue;const dx=a.x-b.x,dy=a.y-b.y;if(dx*dx+dy*dy<144){if(!logged)hits++;
+        if(Math.random()<chance){a.gone=b.gone=true;if(!logged)made++;add.push({x:(a.x+b.x)/2,y:(a.y+b.y)/2,a:Math.random()*7,k:2,cd:0});}else{const t=Math.atan2(dy,dx);a.a=t;b.a=t+Math.PI;a.cd=b.cd=12;}break;}}}
     if(add.length)P=P.filter(p=>!p.gone).concat(add);
     if(time>=TEST&&!logged){logged=true;record();}};
   const record=()=>{const r={T:+T.value,C:+C.value,cat:cat.checked,made};const same=log.findIndex(x=>x.T===r.T&&x.C===r.C&&x.cat===r.cat);if(same>=0)log.splice(same,1);log.push(r);if(log.length>6)log.shift();
