@@ -6,7 +6,7 @@ Too often, students are asked to pick a side: the lab coat or the laptop, test t
 
 👉 **Start exploring:** https://gisc.github.io/chemputing/
 
-![Children climbing the Chemputing learning ladder](assets/img/hero.webp)
+![Children and Cheo the lion cub climbing the Chemputing learning ladder](assets/img/hero.webp)
 
 ## What is it?
 
@@ -20,16 +20,17 @@ A free, playful K-12 learning ladder that stands on two big pillars, **Chemistry
 | 4 · Analysts & Problem Solvers | Grades 9–10 · Secondary 3–4/5 | Simulate, analyse and train models for real problems |
 | 5 · Innovators & Changemakers | Grades 11–12 · JC · Polytechnic · ITE | Design responsible solutions with chemistry and emerging computing technologies |
 
-Four **spiral strands** return at every stage, deeper each time: *Matter & Data*, *Change & Code*, *Patterns & AI*, and *Trust & Tomorrow*.
+Four **spiral strands** return at every stage, deeper each time: *Matter & Data*, *Change & Code*, *Patterns & Predictions*, and *Trust & Tomorrow*. Each module links to the same strand at the other stages, so learners can look back or climb ahead.
 
 Every module has:
 - 🏠 a big question from daily life (ice pops, swimming pools, haze, phone batteries…)
-- 🎮 an interactive activity (sorting, robot coding, cabbage pH lab, decision trees, molecule builder, code labs, blockchain mining, particle simulation, AI training, qubits & BB84, green-chemistry optimiser, AI molecule design, quantum chemistry)
+- 🎮 an interactive activity (sorting, robot coding, cabbage pH lab, decision trees, molecule builder, code labs, blockchain mining, particle simulation, AI training, a lab robot that titrates, qubits & BB84, green-chemistry optimiser, AI molecule design, quantum chemistry)
 - 🛠️ a hands-on "learn by doing" try-it
 - 🧩 real-life "think it through" challenges that turn exam-style ideas into authentic problems
 - 🌏 real-world and industry links, plus careers
 - 💗 a "Do good, stay safe" card: benefit, risk, safeguard (learning with **HEART**: Honesty, Empathy, Accountability, Respect, Thoughtful stewardship)
 - 💡 random **"Do you know?"** facts that marry chemistry and computing, each with its own illustration, plus "Tell me another!"
+- 🔊 a "Read to me" button, so younger learners and new readers can listen
 - 🌗 a living sky: the page light shifts gradually from dawn to noon to dusk to night with the visitor's device clock, with a sun/moon dial to preview any hour
 
 Learners track their own progress, badges and reflections on the **My Journey** page. Everything is stored only in their browser, with backup/restore and a printable portfolio.

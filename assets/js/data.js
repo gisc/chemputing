@@ -2,14 +2,14 @@
    Four spiral strands revisit the same big ideas at every stage, each time deeper:
    A  Matter & Data        (what things are made of  <->  how computers represent things)
    B  Change & Code        (reactions & processes   <->  algorithms & programs)
-   C  Patterns & AI        (models & predictions    <->  data, machine learning, AI)
-   D  Trust & Tomorrow     (safety & sustainability <->  cyber, blockchain, quantum, ethics)
+   C  Patterns & Predictions (models              <->  data, machine learning)
+   D  Trust & Tomorrow     (safety & sustainability <->  cyber safety, trusted records, future computing)
 */
 window.STRANDS = {
   A:{name:"Matter & Data", icon:"🧊", chem:"Particles, properties, materials", comp:"Data, representation, abstraction"},
   B:{name:"Change & Code", icon:"🔁", chem:"Changes, reactions, processes", comp:"Algorithms, programs, debugging"},
-  C:{name:"Patterns & AI", icon:"🔍", chem:"Patterns, models, predictions", comp:"Data, machine learning, AI"},
-  D:{name:"Trust & Tomorrow", icon:"🛡️", chem:"Safety, sustainability, ethics", comp:"Cyber safety, blockchain, quantum"}
+  C:{name:"Patterns & Predictions", icon:"🔍", chem:"Patterns, models, predictions", comp:"Data, models that learn"},
+  D:{name:"Trust & Tomorrow", icon:"🛡️", chem:"Safety, sustainability, ethics", comp:"Cyber safety, trusted records, new kinds of computers"}
 };
 
 window.VALUES = [
@@ -44,7 +44,7 @@ window.STAGES = [
      size:5, start:[0,0], goal:[4,4], goalEmoji:"🧊", walls:[[1,1],[2,1],[3,3],[1,3]], hazards:[[3,1],[2,3]], robot:"🤖"},
    activity2:{type:"sequence", title:"Make a fruit juice ice pop", how:"Put the steps in the right order using the arrows.",
      steps:["Wash your hands","Pour juice into the mould","Put in the stick","Put the mould in the freezer","Wait a few hours","Pull out your ice pop and enjoy!"]},
-   handson:["Play 'Robot Chef': one person is the robot and can only follow exact words.","Stir sugar into warm and cold water. Which dissolves faster?"],
+   handson:["Play 'Robot Chef': one person is the robot and can only follow exact words.","With a grown-up, stir sugar into warm and cold water. Which dissolves faster?"],
    world:["Robots in factories follow exact steps to bake bread and bottle drinks.","Chefs and chemists both write careful recipes so anyone can repeat them."],
    values:{good:"Clear instructions help everyone, including people who are new.",risk:"A robot does exactly what you say, even if it's a mistake.",safe:"Test your steps and fix (debug) mistakes before anyone gets hurt."},
    reflect:"Write the steps for brushing your teeth. Could a robot follow them?",
@@ -52,10 +52,10 @@ window.STAGES = [
   {id:"1C", strand:"C", emoji:"🍓", title:"Teach Robo Fruits", q:"How does a computer learn what a fruit is?",
    chem:"Colours and properties of materials", comp:"Machines learn from examples (AI)", ct:"Pattern spotting",
    life:["Phones can recognise faces and photos.","You learned what an apple is by seeing lots of apples!"],
-   activity:{type:"teach", title:"Be Robo's teacher", how:"Pick examples to teach Robo. Then test Robo on new fruits. Does Robo get confused when it only sees a few examples?",
+   activity:{type:"teach", title:"Be Robo's teacher", how:"Pick examples to teach Robo. Then test Robo on a whole basket. Start with just two or three. What does Robo get wrong?",
      features:["colour","shape","size"],
-     train:[["🍎","Apple",{colour:"red",shape:"round",size:"medium"}],["🍏","Apple",{colour:"green",shape:"round",size:"medium"}],["🍌","Banana",{colour:"yellow",shape:"long",size:"medium"}],["🍓","Strawberry",{colour:"red",shape:"heart",size:"small"}],["🍇","Grape",{colour:"purple",shape:"round",size:"small"}],["🍋","Lemon",{colour:"yellow",shape:"oval",size:"medium"}],["🍉","Watermelon",{colour:"green",shape:"round",size:"big"}],["🫐","Grape",{colour:"purple",shape:"round",size:"small"}]],
-     test:[["🍎","Apple",{colour:"red",shape:"round",size:"medium"}],["🍓","Strawberry",{colour:"red",shape:"heart",size:"small"}],["🍌","Banana",{colour:"yellow",shape:"long",size:"medium"}],["🍉","Watermelon",{colour:"green",shape:"round",size:"big"}],["🍋","Lemon",{colour:"yellow",shape:"oval",size:"medium"}],["🍇","Grape",{colour:"purple",shape:"round",size:"small"}]]},
+     train:[["🍎","Apple",{colour:"red",shape:"round",size:"medium"}],["🍏","Apple",{colour:"green",shape:"round",size:"medium"}],["🍌","Banana",{colour:"yellow",shape:"long",size:"medium"}],["🍓","Strawberry",{colour:"red",shape:"heart",size:"small"}],["🍇","Grape",{colour:"purple",shape:"round",size:"small"}],["🍋","Lemon",{colour:"yellow",shape:"oval",size:"medium"}],["🍉","Watermelon",{colour:"green",shape:"round",size:"big"}],["🫐","Blueberry",{colour:"blue",shape:"round",size:"small"}]],
+     test:[["🍎","Apple",{colour:"red",shape:"round",size:"medium"}],["🍓","Strawberry",{colour:"red",shape:"heart",size:"small"}],["🍌","Banana",{colour:"yellow",shape:"long",size:"medium"}],["🍉","Watermelon",{colour:"green",shape:"round",size:"big"}],["🍋","Lemon",{colour:"yellow",shape:"oval",size:"medium"}],["🍇","Grape",{colour:"purple",shape:"round",size:"small"}],["🍏","Apple",{colour:"green",shape:"round",size:"medium"}],["🫐","Blueberry",{colour:"blue",shape:"round",size:"small"}]]},
    handson:["Play 'Guess my fruit': describe colour, shape and size only. Can a friend guess it?","Look at a fruit with a magnifying glass. What new details do you notice?"],
    world:["Supermarkets use cameras with AI to check if fruit is ripe or bruised.","Farmers use AI to spot sick plants early."],
    values:{good:"AI can help farmers grow more food with less waste.",risk:"AI can be wrong when it has learned from too few or unfair examples.",safe:"Teach AI with many good examples, and let people double-check it."},
@@ -111,7 +111,7 @@ window.STAGES = [
   {id:"2D", strand:"D", emoji:"🪙", title:"Quantum Coin & Secret Codes", q:"Can a coin be heads AND tails at the same time?",
    chem:"Tiny particles behave in strange ways", comp:"Bits vs qubits; chance and secrets", ct:"Probability, prediction",
    life:["You flip a coin to decide who goes first.","You keep your passwords secret."],
-   activity:{type:"coin", title:"Flip vs spin", how:"A flipped coin is already heads or tails when it lands. A spinning 'quantum coin' is a mix of both until you look. Measure it many times and see the pattern."},
+   activity:{type:"coin", title:"Which coin is quantum?", how:"Two coins look the same, but one is a pretend quantum coin. Spin each one, then find the test that tells them apart."},
    handson:["Spin a real coin and stop it with your finger 20 times. Tally the results.","Make a secret code with your friend by shifting letters (A→C, B→D...)."],
    world:["Quantum computers use qubits that can be in a mix of 0 and 1.","Scientists hope quantum computers will help design new medicines and materials."],
    values:{good:"New technology can solve big problems like better batteries.",risk:"Secrets and passwords can be stolen if they're weak.",safe:"Use long passphrases, never share them, and tell an adult about strange messages."},
@@ -136,7 +136,7 @@ window.STAGES = [
   {id:"3B", strand:"B", emoji:"🌫️", title:"Code the Air Monitor", q:"Is the air near my school healthy to breathe today?",
    chem:"Air, pollutants and particles (PM2.5)", comp:"Variables, lists, loops, functions", ct:"Decomposition, algorithmic thinking",
    life:["During haze, you check the air quality before going out.","Weather apps show air quality numbers."],
-   activity:{type:"code", title:"Write the air checker", how:"The sensor gave a list of hourly PM2.5 readings. Finish the function so it returns the average and a health message. Press Run to test.",
+   activity:{type:"code", title:"Write the air checker", how:"The sensor gave a list of hourly PM2.5 readings. Finish the function so it gives the right health message, and show the average. In Singapore, a PM2.5 average above 55 over a day is in the unhealthy range. Press Run to test.",
      starter:`// PM2.5 readings (micrograms per cubic metre) for 8 hours
 const readings = [18, 22, 35, 41, 56, 38, 27, 20];
 
@@ -146,7 +146,7 @@ function checkAir(list) {
     total = total + r;   // add each reading
   }
   const avg = total / list.length;
-  // TODO: if avg is above 37.5 return "Unhealthy: stay indoors"
+  // TODO: if avg is above 55 return "Unhealthy: stay indoors"
   // otherwise return "Healthy: enjoy outside!"
   return "?";
 }
@@ -187,14 +187,14 @@ console.log(checkAir(readings));`,
   {id:"4A", strand:"A", emoji:"💥", title:"Reaction Rate Simulator", q:"Why does food cook faster in a pressure cooker and spoil slower in the fridge?",
    chem:"Collision theory: temperature, concentration, catalysts", comp:"Computer simulation and models", ct:"Modelling, abstraction",
    life:["Fridges slow down food spoiling.","Enzymes in washing powder clean better in warm water."],
-   activity:{type:"particles", title:"Run the particle simulation", how:"Change temperature, concentration and add a catalyst. Count successful collisions per second. Which change speeds the reaction most?"},
+   activity:{type:"particles", title:"Run the particle simulation", how:"Pick a set-up and watch for 5 seconds while the products are counted. Then change one thing and compare. Which change speeds up the reaction most?"},
    handson:["Drop an effervescent tablet into cold, warm and hot water. Time the fizz.","Plot your times on a graph, then compare with the simulation."],
    world:["Catalytic converters in cars speed up reactions that clean exhaust gas.","Chemical engineers simulate reactors on computers before building them."],
    values:{good:"Simulations let us test dangerous reactions safely on a screen.",risk:"Runaway reactions in factories have caused disasters.",safe:"Engineers use simulations, sensors and shutdown systems, and follow safety rules strictly."},
    reflect:"What did the simulation leave out compared with a real reaction?",
    careers:"Chemical engineer, process safety engineer, simulation developer"},
-  {id:"4B", strand:"B", emoji:"⚗️", title:"Titration Data Checker", q:"How do labs make sure test results are trustworthy?",
-   chem:"Titration, moles and concentration", comp:"Functions, loops, data validation", ct:"Algorithmic thinking, debugging",
+  {id:"4B", strand:"B", emoji:"⚗️", title:"Titration Lab: Data & Robot", q:"How do labs make sure test results are trustworthy?",
+   chem:"Titration, moles and concentration", comp:"Functions, data validation, robot control", ct:"Algorithmic thinking, debugging",
    life:["Your bottled water label lists what's in it.","Lab tests check food and medicine quality."],
    activity:{type:"code", title:"Clean the titration data", how:"Students did 6 titrations. One is an outlier. Write code that ignores results more than 0.20 cm³ from the median, then averages the rest (the concordant titres).",
      starter:`// Volumes of acid used (cm3) in 6 titration runs
@@ -217,15 +217,16 @@ function concordantAverage(list) {
 console.log("Median:", median(titres));
 console.log("Concordant average:", concordantAverage(titres));`,
      tests:"concordantAverage", check:"titre"},
-   handson:["Do a real titration with vinegar and baking soda solution, or a virtual one.","Record repeats and decide which are concordant before you calculate."],
-   world:["Water treatment labs run quality checks thousands of times a year.","Pharmaceutical labs must keep untouchable, audited records of every test."],
+   activity2:{type:"titrate", title:"Teach a lab robot to titrate", how:"A robot arm adds alkali to an acid and must stop exactly at neutral. It cannot see the answer. It can only sense pH, think and act. Tune its rules so it is both precise and quick."},
+   handson:["In the school lab with your teacher, titrate vinegar with dilute sodium hydroxide, or try a virtual titration.","Record repeats and decide which are concordant before you calculate."],
+   world:["Water treatment labs run quality checks thousands of times a year.","Lab robots measure and pour liquids day and night, using sensors to correct themselves.","Pharmaceutical labs must keep tamper-evident, audited records of every test."],
    values:{good:"Careful data checks protect public health.",risk:"Deleting 'inconvenient' results without a reason is cheating, and can hurt people.",safe:"State your rule before you look at results, and keep all raw data."},
    reflect:"When is it fair to leave out a result? When is it dishonest?",
-   careers:"Analytical chemist, quality control scientist, data engineer"},
+   careers:"Analytical chemist, lab robotics engineer, quality control scientist, data engineer"},
   {id:"4C", strand:"C", emoji:"🚰", title:"Train a Water-Safety AI", q:"Can an AI decide if water is safe to drink?",
    chem:"pH, turbidity and water treatment", comp:"Machine learning (k-nearest neighbours), bias", ct:"Evaluation, generalisation",
    life:["You trust tap water to be safe.","Apps recommend videos using machine learning."],
-   activity:{type:"knn", title:"Train and test the model", how:"Click the chart to add labelled samples (choose safe ✅ or unsafe ❌ first). The background shows what the AI predicts. Then test it. Try the 'biased data' button and see what goes wrong."},
+   activity:{type:"knn", title:"Train and test the model", how:"Tap the chart to add labelled samples, or start with fair data. The background shows what the AI predicts: green for safe, red for unsafe. A good model must pass safe water AND catch unsafe water."},
    handson:["Measure the pH and cloudiness of tap, rain and pond water (with adult supervision).","Discuss: who should check the AI's decisions?"],
    world:["Smart water networks use sensors and AI to detect leaks and contamination quickly.","Water engineers combine AI alerts with lab tests and human judgement."],
    values:{good:"AI can spot problems early and protect thousands of people.",risk:"Biased or missing data can make AI unsafe for some communities.",safe:"Test AI on varied data, explain its decisions, and keep a human responsible."},
@@ -237,19 +238,19 @@ console.log("Concordant average:", concordantAverage(titres));`,
    activity:{type:"qubit", title:"Play with a qubit, then catch an eavesdropper", how:"Add gates to a qubit and measure it 100 times. Then run a quantum key exchange (BB84) and switch on Eve, the eavesdropper. Can you detect her?"},
    handson:["Look at a street lamp through a diffraction grating: each element shows its own colour lines.","Try a free online quantum circuit simulator with an H gate."],
    world:["New post-quantum encryption standards were published in 2024 to stay safe from future quantum computers.","Quantum sensors and quantum key distribution are being tested in many countries."],
-   values:{good:"Quantum tech could create unbreakable key sharing and better materials.",risk:"Data stolen today could be decrypted later by quantum computers.",safe:"Upgrade to quantum-safe encryption and protect sensitive data now."},
+   values:{good:"Quantum tech could reveal anyone who spies on a shared key, and help design better materials.",risk:"Data stolen today could be decrypted later by quantum computers.",safe:"Upgrade to quantum-safe encryption and protect sensitive data now."},
    reflect:"Why does looking at a qubit change it? How does that help catch Eve?",
    careers:"Quantum engineer, cryptographer, physicist"}
  ]},
  {id:5, name:"Innovators & Changemakers", grades:"Grades 11–12 · JC 1–2 · Polytechnic · ITE · Ages 16–19", color:"s5", img:"assets/img/stage5.webp",
-  tagline:"Design solutions with AI, blockchain and quantum, responsibly.",
-  focus:"Green chemistry, drug and materials discovery, battery supply chains and quantum chemistry. Optimisation, generative AI, distributed ledgers and quantum simulation, with real dual-use ethics.",
+  tagline:"Design responsible solutions with chemistry and computing.",
+  focus:"Green chemistry, drug and materials discovery, battery supply chains and quantum chemistry. Optimisation, simulation and emerging technologies in computing, with real questions about using powerful tools well.",
   ct:"Optimisation, systems thinking, evaluating trade-offs, responsible innovation.",
   modules:[
   {id:"5A", strand:"A", emoji:"🌿", title:"Green Chemistry Optimiser", q:"How can we make useful chemicals with less energy and waste?",
    chem:"Green chemistry, yield, atom economy, catalysts", comp:"Optimisation algorithms, self-driving labs", ct:"Search, trade-offs",
    life:["The paracetamol and plastics you use are made in chemical plants.","Your phone's maps app finds the best route: an optimisation problem."],
-   activity:{type:"optimiser", title:"Find the best conditions", how:"Each experiment costs time and chemicals. Click squares to test temperature and catalyst. Find high yield with few experiments. Then let the algorithm search and compare."},
+   activity:{type:"optimiser", title:"Find the best conditions", how:"Each experiment costs time and chemicals. Tap squares to test temperature and catalyst. Find a yield of 90% or more with few experiments. Then let the algorithm search and compare."},
    handson:["Calculate atom economy for two routes to the same product.","Design a 'self-driving lab' flowchart: robot runs experiment → AI chooses next one."],
    world:["Self-driving labs combine robots and AI to run hundreds of experiments in days.","Pharmaceutical firms redesign processes to cut solvent waste dramatically."],
    values:{good:"Fewer experiments means less waste, energy and cost.",risk:"Optimising only for profit or speed can ignore safety and pollution.",safe:"Include safety, energy and waste in the goal you optimise for (the 12 principles of green chemistry)."},
@@ -268,16 +269,16 @@ console.log("Concordant average:", concordantAverage(titres));`,
    chem:"Electrochemistry, battery materials, recycling", comp:"Distributed ledgers, digital signatures, data integrity", ct:"Systems thinking",
    life:["Your phone, e-scooter and the bus may use lithium-ion batteries.","Second-hand phones get refurbished or recycled."],
    activity:{type:"chain", mode:"sha", title:"Trace a battery through its life", how:"Each step in the battery's life is a block. Mine the next block, then play the fraudster: change the mine's location in an old block. Can the network detect it?",
-     start:["Mine: cobalt from certified mine #A17, no child labour audit OK","Refinery: 2 t cobalt sulfate, 30% recycled content","Cell factory: 10,000 NMC cells, carbon footprint 61 kg CO2e/kWh"]},
+     start:["Mine: cobalt from certified mine #A17, no child labour audit OK","Refinery: 2 t cobalt sulfate, 30% recycled content","Cell factory: 10,000 NMC cells, carbon footprint 61 kg CO2e/kWh"], next:"E-scooter: battery fitted, serial number logged"},
    handson:["Map the journey of a phone battery on a world map.","Find out where to drop off old batteries in your neighbourhood (e-waste bins)."],
-   world:["The EU requires digital 'battery passports' for EV and industrial batteries from 2027.","Recycling plants recover lithium, nickel and cobalt from old batteries."],
+   world:["The EU requires digital 'battery passports' for electric vehicle, e-bike, e-scooter and large industrial batteries from February 2027.","Recycling plants recover lithium, nickel and cobalt from old batteries."],
    values:{good:"Traceability can reward responsible mining and recycling.",risk:"Garbage in, garbage out: a ledger can't fix false data entered at the start; it can also expose workers' privacy.",safe:"Combine ledgers with independent audits, sensors and privacy-by-design."},
    reflect:"What can a blockchain prove, and what can't it prove?",
    careers:"Battery engineer, supply chain auditor, blockchain architect"},
   {id:"5D", strand:"D", emoji:"🔮", title:"Quantum Chemistry Simulator", q:"Why do we need quantum computers to design better batteries and fertilisers?",
    chem:"Bonding energy, molecular orbitals", comp:"Exponential growth, variational quantum algorithms", ct:"Abstraction, complexity",
    life:["Fertilisers grow food for billions; making them uses lots of energy.","Better batteries mean longer phone life and cleaner transport."],
-   activity:{type:"quantumchem", title:"Explode the memory, then find the bond", how:"First see how fast classical memory grows as molecules get bigger. Then act as a variational algorithm: tune the H₂ bond length to find the lowest energy."},
+   activity:{type:"quantumchem", title:"Explode the memory, then find the bond", how:"First see how fast classical memory grows as molecules get bigger. Then act as a variational algorithm: tune the bond length of hydrogen (H₂) to find the lowest energy."},
    handson:["Run a small quantum chemistry example in an open-source quantum SDK (with teacher support).","Research one molecule (e.g., FeMoco) that classical computers struggle with."],
    world:["Companies and universities are exploring quantum computers for chemistry and materials.","Today's quantum computers are noisy; useful advantage for chemistry is still being researched."],
    values:{good:"Quantum simulation could help design greener fertilisers and batteries.",risk:"Hype can mislead investors and the public; access may be unequal between countries.",safe:"Communicate honestly about limits and share knowledge openly and fairly."},
